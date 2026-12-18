@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, intial-scale=1">
+    <title> You encounter... </title>
+    <style>
+        body{
+            background-color: #273f59;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    </style>
+</head>
+<body> 
+    <h1 style="text-align: center;border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px;"> You find a new sword but some coins fall and the dragon awakens.</h1>
+  <img src="Images/angrydragon.png" style="display: block; margin: 0 auto;">
+    <h2 style="text-align: center;border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px;"> <a hreF="Dragondeath">Click here to run from the dragon </hreF></a> </h2> <pb></pb>
+    <h2 style="text-align: center;border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px;"> <a hreF="dragonfightwin">Click here to fight </hreF></a> </h2> <pb></pb>
+
+</body>
+</html>

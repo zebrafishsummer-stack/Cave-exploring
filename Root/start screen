@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Maze decipher </title>
+    <style>
+        body{
+            background-color: #273f59;
+            background-image: url("Images/Caves [Recovered].png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 90vh;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <h1 style="text-align: center;  border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px; margin-bottom: 370px;"><u> Find your way through the maze.</u></h1>
+   
+
+    <h2 style="text-align: center;border: 2px solid rgb(0, 0, 0);
+  padding: 15px 25px; background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto;
+  border-radius: 8px;"><a hreF="Left-path">left</a> <a hreF="Middle-path" style="margin: 0 175px;">straight <a hreF="Right-path">right</a></h2>
+     
+    <h3 style="text-align: center; margin-top: 20;color: red;color: red; text-align: center; border: 2px solid red; padding: 15px 25px;
+  background-color: rgba(255, 252, 252, 0.7); width: fit-content; margin: 20px auto; border-radius: 8px;"><u> Choose your path wisely, you may encounter dangers or treausres.</h3></u>
+    
+    <a hreF=""></a>
+</body>
+</html>
